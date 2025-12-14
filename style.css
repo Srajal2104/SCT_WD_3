@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #1b1f3b, #090b1a);
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* NAV */
+nav {
+    padding: 20px 40px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+nav h2 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* GAME */
+.game-container {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.game-container h1 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #38e8ff, #8b5cf6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+/* MODE */
+.mode-select button {
+    margin: 10px;
+    padding: 12px 22px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(135deg, #38e8ff, #8b5cf6);
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mode-select button:hover {
+    transform: scale(1.08);
+}
+
+/* BOARD */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 15px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 18px;
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cell:hover {
+    background: rgba(255,255,255,0.15);
+    transform: scale(1.05);
+}
+
+/* SYMBOLS */
+.cell.X {
+    color: #38e8ff;
+    text-shadow: 0 0 15px #38e8ff;
+}
+
+.cell.O {
+    color: #8b5cf6;
+    text-shadow: 0 0 15px #8b5cf6;
+}
+
+/* STATUS */
+#status {
+    margin: 20px 0;
+    font-size: 1.2rem;
+}
+
+/* RESET */
+.reset {
+    padding: 12px 30px;
+    border-radius: 25px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reset:hover {
+    transform: scale(1.08);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.6;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+    .board {
+        grid-template-columns: repeat(3, 80px);
+    }
+    .cell {
+        width: 80px;
+        height: 80px;
+    }
+}

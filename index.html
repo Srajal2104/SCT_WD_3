@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tic Tac Toe | Premium Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>TIC TAC TOE ✨</h2>
+</nav>
+
+<section class="game-container">
+    <h1>Tic Tac Toe</h1>
+    <p class="subtitle">Play Smart. Play Stylish.</p>
+
+    <div class="mode-select">
+        <button onclick="setMode('pvp')">👥 Player vs Player</button>
+        <button onclick="setMode('ai')">🤖 Player vs Computer</button>
+    </div>
+
+    <div class="board" id="board">
+        <div class="cell" onclick="makeMove(0)"></div>
+        <div class="cell" onclick="makeMove(1)"></div>
+        <div class="cell" onclick="makeMove(2)"></div>
+        <div class="cell" onclick="makeMove(3)"></div>
+        <div class="cell" onclick="makeMove(4)"></div>
+        <div class="cell" onclick="makeMove(5)"></div>
+        <div class="cell" onclick="makeMove(6)"></div>
+        <div class="cell" onclick="makeMove(7)"></div>
+        <div class="cell" onclick="makeMove(8)"></div>
+    </div>
+
+    <h3 id="status">Player X's Turn</h3>
+
+    <button class="reset" onclick="resetGame()">🔄 Reset Game</button>
+</section>
+
+<footer>
+    <p>© 2025 Srajal Sahu | Designed with ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
